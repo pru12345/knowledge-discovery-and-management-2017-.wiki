@@ -15,7 +15,10 @@ generating tokens,lemma,pos tagging,ner relation ship and tree
 2. Reading a data-set
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%201/1b/read_dataset.PNG)
+
 sentiment analysis 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%201/1b/sentiment.PNG)
 
 3.Question Answering system 
 
