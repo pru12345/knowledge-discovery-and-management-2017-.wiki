@@ -25,4 +25,12 @@ Spark Tasks:
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/2_java.PNG)
 
+### results 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/2_result.PNG)
+
+
+### 3.Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+
+
 
