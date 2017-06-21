@@ -13,3 +13,8 @@ Spark Tasks:
 ## b.Map Reduce and Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/19369281_1192885084168022_1590420201_o.jpg?raw=true)
+
+
+### 2.In Class QuestionWrite a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).a.Write a function Fin Java using CoreNLP to extract Lemmatized Words b.Call the function F from a SparkTransformationfunctionc.Use 1 (c) diagram to guide the rest of the task.
+
+
