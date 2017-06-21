@@ -32,5 +32,20 @@ Spark Tasks:
 
 ### 3.Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
+### scala object
+
+ ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/3_scala.png)
+
+### feature extraction & Question processing 
+ ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/3_que.png)
+
+ ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/3_pos_que.PNG)
+
+Questions : 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/que_1.PNG)
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/que_2.PNG)
+
 
 
