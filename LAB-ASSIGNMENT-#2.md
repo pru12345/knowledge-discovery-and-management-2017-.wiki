@@ -17,4 +17,12 @@ Spark Tasks:
 
 ### 2.In Class QuestionWrite a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).a.Write a function Fin Java using CoreNLP to extract Lemmatized Words b.Call the function F from a SparkTransformationfunctionc.Use 1 (c) diagram to guide the rest of the task.
 
+### scala object
+
+ ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/2_scala.PNG)
+
+### java class
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/2_java.PNG)
+
 
