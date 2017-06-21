@@ -8,6 +8,7 @@ a.Map vs FlatMap
 
 Return a new distributed dataset formed by passing each element of the source through a function func, where flat map Similar to map, but each input item can be mapped to 0 or more output items (so func should return a Seq rather than a single item)
 
-b.Map Reduce
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%202/19449342_1192877750835422_93495205_o.jpg)
 
-c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
+b.Map Reduce and Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
+
