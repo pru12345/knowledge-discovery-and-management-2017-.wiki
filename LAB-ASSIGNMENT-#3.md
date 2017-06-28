@@ -9,9 +9,7 @@
 ### 2.In Class QuestionWrite a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Wordsa.
 
 Try without NLP
-
 Try with Lemmatizationc
-
 Try with NGrams
 
 code
