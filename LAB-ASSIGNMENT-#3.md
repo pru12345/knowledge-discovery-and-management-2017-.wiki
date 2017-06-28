@@ -14,8 +14,27 @@ Try with Lemmatizationc
 
 Try with NGrams
 
+code
 
+lemma
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/lemma.png)
+
+ngram
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/nGram.png)
+
+tfidf - word2vect
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/word2vec.png)
+
+results:
 
 
 ### 3.Take home QuestionCreate a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+
+code 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/question_ans.png)
+
+results
