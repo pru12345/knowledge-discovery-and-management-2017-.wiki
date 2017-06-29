@@ -18,9 +18,14 @@ lemma
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/lemma.png)
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/lemmaw2vec2.PNG)
+
 ngram
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/nGram.png)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%203/ngramout1.PNG)
+
+if we try to run word to vect on the ngram-2 this throws an error showing that no synonymous are found. 
 
 tfidf - word2vect
 
