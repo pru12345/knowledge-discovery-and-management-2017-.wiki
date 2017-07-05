@@ -36,9 +36,14 @@ output:
 d.Group the Data into LDA in below given pipeline and compare results
 
 i.Data=>LDA
-
+output 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_tf.PNG)
 ii.Data=> NLP =>LDA
-
+output 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_nlp_tf.PNG)
 iii.Data=>NLP=>StopWord=>LDA
-
+output 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_nlp_stop_tf.PNG)
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA
+output 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_4.PNG)
