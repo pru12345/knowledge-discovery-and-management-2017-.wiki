@@ -2,7 +2,7 @@
 
 1.In Class QuestionWrite a simple spark program to read a dataset and do the following tasks
 a.Extract Triplets using OpenIE
-### opeie
+### openie
 
 Open information extraction (open IE) refers to the extraction of relation tuples, typically binary relations, from plain text. The central difference is that the schema for these relations does not need to be specified in advance; typically the relation name is just the text linking two arguments. For example, Barack Obama was born in Hawaii would create a triple (Barack Obama; was born in; Hawaii), corresponding to the open domain relation was-born-in(Barack-Obama, Hawaii). 
 
@@ -51,15 +51,20 @@ output
 
 Question answering system : 
 
-wordnet Q&A 
+concepnet Q&A
 code: 
-
-
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/QA%20conceptnet.PNG)
 output:
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/water.PNG)
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/water2.PNG)
 
-concepnet Q&A
+wordnet Q&A
+
+code:
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/QA%20wordnet.PNG)
+output:
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/wordnet_ans.png)
 
 
