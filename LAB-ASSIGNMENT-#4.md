@@ -48,6 +48,7 @@ d.Group the Data into LDA in below given pipeline and compare results
 ### output 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_4.PNG)
 
+we used different pipelines before doing lda comparing all the outputs, they produce different outputs for each instance because in the first case we use the pair of split words and term frequency and further process filter the junk words from raw words by nlp(lemmatization) and stopword removal, they remove the redundant words to make the classification done more accurately .  
 
 ### Question answering system : 
 
