@@ -47,3 +47,19 @@ output
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 output 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/lda_4.PNG)
+
+
+Question answering system : 
+
+wordnet Q&A 
+code: 
+
+
+output:
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/water.PNG)
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/water2.PNG)
+
+concepnet Q&A
+
+
