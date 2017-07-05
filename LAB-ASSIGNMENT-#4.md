@@ -22,11 +22,14 @@ ConceptNet is a freely-available semantic network, designed to help computers un
 
 code:-
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/concept_net_que.PNG)
 
 output:-
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/conceptnet5.png)
+
 c.Extract Synonyms using WordNet
+
 
 d.Group the Data into LDA in below given pipeline and compare results
 
