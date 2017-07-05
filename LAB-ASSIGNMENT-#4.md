@@ -29,8 +29,10 @@ output:-
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/conceptnet5.png)
 
 c.Extract Synonyms using WordNet
-
-
+code : 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/wordnet_code.PNG)
+output:
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/word_web.png)
 d.Group the Data into LDA in below given pipeline and compare results
 
 i.Data=>LDA
