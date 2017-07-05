@@ -16,7 +16,16 @@ openie-output
 
 b.Extract Semantic Meaning using ConceptNet
 
+### ConceptNet:- 
 
+ConceptNet is a freely-available semantic network, designed to help computers understand the meanings of words that people use.ConceptNet originated from the crowdsourcing project Open Mind Common Sense, which was launched in 1999 at the MIT Media Lab. It has since grown to include knowledge from other crowdsourced resources, expert-created resources, and games with a purpose.
+
+code:-
+
+
+output:-
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/conceptnet5.png)
 c.Extract Synonyms using WordNet
 
 d.Group the Data into LDA in below given pipeline and compare results
