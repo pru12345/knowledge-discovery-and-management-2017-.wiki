@@ -6,8 +6,11 @@ LAB ASSIGNMENT #5
 
 ## Conduct  and compare K-Means vs LDA 
 k-means 
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/kmeans.JPG)
+
 lda 
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/lda.JPG)
 
 ### Kmeans Vs LDA
@@ -16,35 +19,55 @@ lda
 ## Conduct and compare Different Feature Vectors
 
 1)FV1: Data => NLP => TF==> Feature Vector 
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/tfnlp.JPG)
+
 2)FV2: Data => NLP => TFIDF => Feature Vector
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/tfnlp.JPG)
+
 3)FV3: Data => TFIDF  => Feature Vector
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/tfidf.JPG)
 
 ### Random Forest:
 
 1)FV1:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/rftf.JPG)
+
 2)FV2:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/rf.JPG)
+
 3)FV3:
+
 https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/rftfidf.JPG
 
 ### Naïve Bayes 
 
 1)FV1:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/nbtf.JPG)
+
 2)FV2:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/nb.JPG)
+
 3)FV3:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/nbnonlp.JPG)
 
 ### Decision Tree
 
 1)FV1:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/dttf.JPG)
+
 2)FV2:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/dt.JPG)
+
 3)FV3:
+
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/dtnonlp.JPG)
