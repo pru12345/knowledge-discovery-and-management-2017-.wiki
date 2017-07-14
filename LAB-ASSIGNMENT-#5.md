@@ -15,6 +15,7 @@ lda
 
 ### Kmeans Vs LDA
 
+If you aware of Gaussian Mixture Model you can check the difference between K-means and GMM. The difference is K-means is hard clustering and GMM is soft clustering as LDA. In most cases with LDA and GMM you will have better results than with K-means in topic detection, just because GMM and LDA better model the problem where single document may belong to several different topics.
 
 ## Conduct and compare Different Feature Vectors
 
