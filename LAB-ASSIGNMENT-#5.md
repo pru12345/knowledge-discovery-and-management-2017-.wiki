@@ -42,7 +42,7 @@ lda
 
 3)FV3:
 
-https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/rftfidf.JPG
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/rftfidf.JPG)
 
 ### Naïve Bayes 
 
