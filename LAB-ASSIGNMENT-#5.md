@@ -84,4 +84,8 @@ task 2
 
 Assuming each line in data set as an independent topic and try to group them into clusters and this question is fed into model this gives the most relevant sentences from the document. 
 
+code : 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/code.PNG)
+results : 
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%204/documentation/que_ans.PNG)
