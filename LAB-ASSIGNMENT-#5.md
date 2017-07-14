@@ -71,3 +71,17 @@ lda
 3)FV3:
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp5/dtnonlp.JPG)
+
+
+Accuracy Comparsion
+
+Naive bayes  - 45.33 
+radom forests - 53
+Desition trees - 47 
+
+
+task 2 
+
+Assuming each line in data set as an independent topic and try to group them into clusters and this question is fed into model this gives the most relevant sentences from the document. 
+
+
