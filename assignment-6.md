@@ -28,6 +28,8 @@ iv.Add 5 individuals to the Ontology
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/ind.PNG)
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/indop.PNG)
+
 v.Perform SPARQL queries based on your new object properties
 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/que1.PNG)
