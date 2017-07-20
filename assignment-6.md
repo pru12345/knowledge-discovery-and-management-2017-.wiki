@@ -42,6 +42,8 @@ ii.Create a sample triplet set from your data based on the object and data prope
 individuals 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/p1.JPG)
 
+clsses
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/n1.JPG)
 
 
 
