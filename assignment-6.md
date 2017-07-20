@@ -8,6 +8,8 @@ A free, open-source ontology editor and framework for building intelligent syste
 
 i.Create Equivalent Classes for all possible classes
 
+
+
 ii.Add additional details to the object properties which don’t have domain or range specified
 
 iii.Under the Ethnicity Class, create at least 3 subclasses and 2 object properties 
@@ -25,9 +27,25 @@ i.Design your own ontology (classes, hierarchy, object and data properties) base
 
 a.Your own data
 
-b.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/dataset.PNG)
+
+Triplet Extraction output 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/tripketop.PNG)
+
+Program Execution
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/intfinal.JPG)
 
 ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+Classes
+
+
+Object Properties
+
+
+
 
 iii.Formulate 5 valid and informative queries and execute them. Reportthe results
 
