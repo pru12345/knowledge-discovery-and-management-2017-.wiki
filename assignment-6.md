@@ -7,17 +7,33 @@
 A free, open-source ontology editor and framework for building intelligent systems Protégé is supported by a strong community of academic, government, and corporate users, who use Protégé to build knowledge-based solutions in areas as diverse as biomedicine, e-commerce, and organizational modeling.
 
 i.Create Equivalent Classes for all possible classes
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/step1.PNG)
 
-
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/step2.PNG)
 
 ii.Add additional details to the object properties which don’t have domain or range specified
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/step3.PNG)
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/step4.PNG)
+
 iii.Under the Ethnicity Class, create at least 3 subclasses and 2 object properties 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/obj.PNG)
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/objop.PNG)
+
 
 iv.Add 5 individuals to the Ontology
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/ind.PNG)
+
 v.Perform SPARQL queries based on your new object properties
 
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/que1.PNG)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/que2.PNG)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/que3.PNG)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/que4.PNG)
 
 
 
