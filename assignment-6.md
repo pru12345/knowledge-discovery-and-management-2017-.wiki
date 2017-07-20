@@ -2,7 +2,9 @@
 
 ### task 1 
 
-1.In Class QuestionComplete the family Ontology as explained in tutorial in the following manner.
+### 1.In Class QuestionComplete the family Ontology as explained in tutorial in the following manner.
+
+A free, open-source ontology editor and framework for building intelligent systems Protégé is supported by a strong community of academic, government, and corporate users, who use Protégé to build knowledge-based solutions in areas as diverse as biomedicine, e-commerce, and organizational modeling.
 
 i.Create Equivalent Classes for all possible classes
 
@@ -13,6 +15,7 @@ iii.Under the Ethnicity Class, create at least 3 subclasses and 2 object propert
 iv.Add 5 individuals to the Ontology
 
 v.Perform SPARQL queries based on your new object properties
+
 
 
 
