@@ -1,4 +1,6 @@
-### lab 6 
+## lab 6 
+
+### task 1 
 
 1.In Class QuestionComplete the family Ontology as explained in tutorial in the following manner.
 
