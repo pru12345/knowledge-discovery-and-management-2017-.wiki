@@ -45,7 +45,20 @@ individuals
 clsses
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/n1.JPG)
 
-
-
 iii.Formulate 5 valid and informative queries and execute them. Reportthe results
 
+query 1
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/q10.JPG)
+
+query 2 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/q2.JPG)
+
+query 3 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/q5.JPG)
+
+query 4 
+
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp6/q8.JPG)
