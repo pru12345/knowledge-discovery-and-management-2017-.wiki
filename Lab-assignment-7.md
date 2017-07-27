@@ -16,9 +16,10 @@ lab assignment 7
 ### Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances).
 dl query : 
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que1.jpg)
-![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que1.jpg)
-
-![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que1.jpg)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que2.jpg)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que3.jpg)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que4.jpg)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp 7/que5.jpg)
 
 
 
