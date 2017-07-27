@@ -8,7 +8,7 @@ lab assignment 7
 ### Extracted Data Properties
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/dprop.JPG)
 ### Extracted Object Properties
-![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/oprop.JPG)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/obop.JPG)
 ### Extracted Individuals
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/in.JPG)
 ### Extracted Triplets
