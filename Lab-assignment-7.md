@@ -12,7 +12,7 @@ lab assignment 7
 ### Extracted Individuals
 ![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/in.JPG)
 ### Extracted Triplets
-![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/trip_3.JPG)
+![](https://github.com/pru12345/knowledge-discovery-and-management-2017-/blob/master/nlp%207/images/trip3_1.JPG)
 ### Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances).
 
 ### dl query : 
